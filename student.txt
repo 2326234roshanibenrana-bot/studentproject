@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 course: BBA computer
+=======
+course:MCA
+>>>>>>> try3
