@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-course: BBA computer
-=======
-course:MCA
->>>>>>> try3
+employee information
