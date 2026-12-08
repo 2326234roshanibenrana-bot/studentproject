@@ -1,1 +1,1 @@
-course:BBA
+course: BBA computer
